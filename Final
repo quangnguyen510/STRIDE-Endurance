@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quang Nguyen | Triathlon Coach</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+color:#111;
+}
+
+header{
+background:url("https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7");
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+header h1{
+font-size:50px;
+margin:0;
+}
+
+header p{
+font-size:22px;
+}
+
+.btn{
+background:#ff4d00;
+color:white;
+padding:14px 30px;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+}
+
+section{
+max-width:1100px;
+margin:auto;
+padding:70px 20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+border:1px solid #eee;
+padding:25px;
+border-radius:10px;
+}
+
+.card h3{
+margin-top:0;
+}
+
+.dark{
+background:#111;
+color:white;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:black;
+color:white;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>Quang Nguyen</h1>
+
+<p>Triathlon Coach | STRIDE Management</p>
+
+<p><strong>Train Smart. Race Strong.</strong></p>
+
+<br>
+
+<a class="btn">Start Coaching</a>
+
+</header>
+
+
+
+<section>
+
+<h2>About the Coach</h2>
+
+<p>
+
+Triathlon coach focused on endurance performance and science-based training.
+Helping athletes improve in swimming, cycling and running.
+
+</p>
+
+</section>
+
+
+
+<section>
+
+<h2>Coaching Programs</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Triathlon Coaching</h3>
+
+<p>
+
+Full coaching for Ironman 70.3, Ironman 140.6 and Olympic triathlon athletes.
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Swimming Coaching</h3>
+
+<p>
+
+Improve technique, breathing control and open water swimming efficiency.
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Cycling Coaching</h3>
+
+<p>
+
+Power-based training to increase FTP and long distance endurance.
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Running Coaching</h3>
+
+<p>
+
+Improve running economy, threshold and race pacing.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="dark">
+
+<h2>Athlete Results</h2>
+
+<p>
+
+Athletes coached through STRIDE Management have completed:
+
+</p>
+
+<ul>
+
+<li>Ironman 70.3 finishers</li>
+<li>Sub 5h Ironman 70.3</li>
+<li>Marathon personal best</li>
+
+</ul>
+
+</section>
+
+
+
+<section>
+
+<h2>Apply for Coaching</h2>
+
+<input placeholder="Name" style="width:100%;padding:12px;margin-bottom:10px">
+
+<input placeholder="Email" style="width:100%;padding:12px;margin-bottom:10px">
+
+<input placeholder="Goal (Ironman / Marathon etc)" style="width:100%;padding:12px;margin-bottom:10px">
+
+<br><br>
+
+<button class="btn">Apply Now</button>
+
+</section>
+
+
+
+<footer>
+
+<p>Quang Nguyen | Triathlon Coach</p>
+
+<p>STRIDE Management</p>
+
+</footer>
+
+
+</body>
+</html>
